@@ -22,7 +22,7 @@ def save_data(df, output_path):
 
 if __name__ == "__main__":
     raw_path = '../heart_failure_raw/heart_failure_clinical_records_dataset.csv'
-    output_folder = 'preprocessing/heart_failure_preprocessing'
+    output_folder = 'heart_failure_preprocessing'
     
     df = load_data(raw_path)
     df_clean = preprocess_data(df)
